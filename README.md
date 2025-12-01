@@ -536,7 +536,7 @@ If you encounter issues not covered in this guide:
 
 ---
 
-**Last Updated:** December 2024  
+**Last Updated:** 01,December 2025  
 **Version:** 1.0 - Phase 1  
 **Tested On:** Ubuntu 22.04 LTS, Windows 10/11
 
