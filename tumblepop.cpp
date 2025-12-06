@@ -1365,14 +1365,14 @@ int main()
     Texture bg_tex, player_tex, enemy_tex, block_tex, projectile_tex;
     Texture octopus_tex, minion_tex, revolve_tex;
     
-    if (!bg_tex.loadFromFile("/mnt/user-data/uploads/bg.png")) cout << "Failed to load bg" << endl;
-    if (!player_tex.loadFromFile("/mnt/user-data/uploads/player.png")) cout << "Failed to load player" << endl;
-    if (!enemy_tex.loadFromFile("/mnt/user-data/uploads/enemy1.png")) cout << "Failed to load enemy" << endl;
-    if (!block_tex.loadFromFile("/mnt/user-data/uploads/block1.png")) cout << "Failed to load block" << endl;
-    if (!projectile_tex.loadFromFile("/mnt/user-data/uploads/projectile.png")) cout << "Failed to load projectile" << endl;
-    if (!octopus_tex.loadFromFile("/mnt/user-data/uploads/Octopus.png")) cout << "Failed to load octopus" << endl;
-    if (!minion_tex.loadFromFile("/mnt/user-data/uploads/min2.png")) cout << "Failed to load minion" << endl;
-    if (!revolve_tex.loadFromFile("/mnt/user-data/uploads/revolve.png")) cout << "Failed to load revolve" << endl;
+    if (!bg_tex.loadFromFile("Data/bg.png")) cout << "Failed to load bg" << endl;
+    if (!player_tex.loadFromFile("Data/player.png")) cout << "Failed to load player" << endl;
+    if (!enemy_tex.loadFromFile("Data/enemy1.png")) cout << "Failed to load enemy" << endl;
+    if (!block_tex.loadFromFile("Data/block1.png")) cout << "Failed to load block" << endl;
+    if (!projectile_tex.loadFromFile("Data/projectile.png")) cout << "Failed to load projectile" << endl;
+    if (!octopus_tex.loadFromFile("Data/Octopus.png")) cout << "Failed to load octopus" << endl;
+    if (!minion_tex.loadFromFile("Data/min2.png")) cout << "Failed to load minion" << endl;
+    if (!revolve_tex.loadFromFile("Data/revolve.png")) cout << "Failed to load revolve" << endl;
     
     Sprite bg_sprite(bg_tex);
     Sprite player_sprite(player_tex);
@@ -1385,7 +1385,7 @@ int main()
     
     // Load music
     Music music;
-    if (!music.openFromFile("/mnt/user-data/uploads/mus.ogg"))
+    if (!music.openFromFile("Data/mus.ogg"))
     {
         cout << "Failed to load music" << endl;
     }
